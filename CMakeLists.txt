@@ -453,6 +453,7 @@ endif()
 
 if(LIEF_TESTS)
   enable_testing()
+  add_subdirectory(components/relocation_mapping_checker)
   add_subdirectory(tests)
 endif()
 

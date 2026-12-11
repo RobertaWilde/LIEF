@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid76706",
+  "B": "/home/dev/feedback/uid76706",
+  "sha": "f12306c93d80c5cc2f71f5ac0ebef4e2954f7386",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "lief-project",
+    "repo": "LIEF",
+    "sha": "f12306c93d80c5cc2f71f5ac0ebef4e2954f7386"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "LIEF",
+    "cloneUrl": "https://github.com/RobertaWilde/LIEF.git"
+  },
+  "at": "2026-12-11T02:08:30.291Z"
+}
